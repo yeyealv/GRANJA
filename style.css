@@ -1,0 +1,39 @@
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0nKoaGp8jb04EfbfvifhWA2GBcItjtxpH7w&s");
+    background-repeat: no-repeat;  
+  background-size: cover; 
+}
+header{
+    color: #e9ecef;
+}
+
+.card-plant {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card-plant:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.plant-img {
+    height: 120px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.4s ease;
+}
+
+.card-plant:hover .plant-img {
+    transform: rotate(5deg) scale(1.1);
+}
+
+.progress {
+    background-color: #e9ecef;
+    border-radius: 10px;
+}
+
+.form-control, .form-select, .btn {
+    border-radius: 10px;
+}
